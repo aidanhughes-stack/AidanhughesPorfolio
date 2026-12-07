@@ -8,6 +8,44 @@
   <title>Writing | Aidan Hughes</title>
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="styles.css">
+
+  <style>
+    /* Keep this page’s preview layout together, including when shared CSS is cached. */
+    .writing-list {
+      width:90%; max-width:1120px; margin:0 auto 40px;
+      display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:24px;
+    }
+    .writing-list > .writing-entry {
+      display:grid; grid-template-columns:100px minmax(0,1fr); gap:20px;
+      padding:22px; border:1px solid #ffffff30; align-items:start; min-width:0;
+    }
+    .writing-list .writing-thumbnail {
+      display:block; width:100px; height:129px; overflow:hidden; background:#e9e6da;
+    }
+    .writing-list .writing-thumbnail img {
+      display:block; width:100px; height:129px; max-width:100%; object-fit:contain;
+    }
+    .writing-list .writing-entry h2 {
+      font:normal 28px/1.2 Georgia,serif; margin:8px 0 12px;
+    }
+    .writing-list .writing-entry p:not(.eyebrow) {
+      font-size:14px; line-height:1.55; margin:0 0 16px;
+    }
+    .writing-list .writing-entry .button {
+      white-space:normal; font-size:12px; padding:10px 12px;
+    }
+    @media(max-width:900px) {
+      .writing-list { grid-template-columns:1fr; gap:16px; }
+    }
+    @media(max-width:480px) {
+      .writing-list > .writing-entry {
+        grid-template-columns:75px minmax(0,1fr); padding:16px; gap:16px;
+      }
+      .writing-list .writing-thumbnail,
+      .writing-list .writing-thumbnail img { width:75px; height:97px; }
+      .writing-list .writing-entry h2 { font-size:24px; }
+    }
+  </style>
 </head>
 <body id="top">
 <a class="skip" href="#main">Skip to content</a>
@@ -17,14 +55,14 @@
 <div class="page-title"><p class="eyebrow">SCRIPTS / STORIES / CONCEPTS</p><h1>Writing.</h1></div>
 <section class="writing-list" aria-label="Writing projects">
   <article class="writing-entry">
-    <a class="writing-thumbnail" href="live-a-little.html"><img src="assets/live-a-little-cover.png" alt="Live a Little screenplay title page" width="773" height="1000"></a>
+    <a class="writing-thumbnail" href="live-a-little.html"><img src="assets/live-a-little-cover.png" alt="Live a Little screenplay title page" width="100" height="129"></a>
     <div><p class="eyebrow">SHORT FILM SCRIPT</p><h2><a href="live-a-little.html">Live a Little ↗</a></h2>
       <p>This script really expanded my screenwriting skills. I think it is the best-formatted and best-written script I have made.</p>
       <a class="button" href="live-a-little.html">Read script &amp; reflection ↗</a>
     </div>
   </article>
   <article class="writing-entry">
-    <a class="writing-thumbnail" href="topanga-commercial.html"><img src="assets/topanga-script-preview.png" alt="Page of the TOPANGA commercial concept script" width="619" height="800"></a>
+    <a class="writing-thumbnail" href="topanga-commercial.html"><img src="assets/topanga-script-preview.png" alt="Page of the TOPANGA commercial concept script" width="100" height="129"></a>
     <div><p class="eyebrow">PERSONAL COMMERCIAL CONCEPT</p><h2><a href="topanga-commercial.html">TOPANGA commercial ↗</a></h2>
       <p>This script is for a commercial for a brand I like.</p>
       <a class="button" href="topanga-commercial.html">Read script &amp; approach ↗</a>
