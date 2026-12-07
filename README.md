@@ -1,28 +1,35 @@
-# Aidan Hughes — Selected Frames
+# Aidan Hughes — Media Portfolio
 
-## Open the site
-Unzip this package, keep all files and the assets folder together, and open index.html in your browser. The commercial plays on its own project page. No installation is required.
+## View the update
+Extract the ZIP completely. Keep all files and assets together, then open index.html in a browser. YouTube playback needs an internet connection. Open PDF is provided for mobile browsers that do not display an embedded PDF.
 
-## Publish with GitHub Pages
-1. Create a public GitHub repository (for example, aidan-portfolio).
-2. Choose Add file → Upload files. Upload the contents of this ZIP directly to the repository root, including the assets folder. Do not upload the ZIP itself or an extra enclosing folder.
-3. Commit the files.
-4. Open Settings → Pages. Under Build and deployment, choose Deploy from a branch, select main and / (root), then Save.
-5. When GitHub shows your published URL, open it and verify the video, images, email, and LinkedIn links. Use that working URL for Canvas, or submit screenshots if publishing is unfinished.
+## Update your existing GitHub Pages website
+1. Open your existing aidanhughes-stack/AidanhughesPorfolio repository.
+2. On its Code tab, choose Add file → Upload files.
+3. Drag in ALL the contents of the extracted ZIP, including the entire assets folder. Keep index.html at the repository root. Do not upload the ZIP or an enclosing folder.
+4. Commit the changes. Existing matching files will be replaced; new project pages and media will be added.
+5. Keep your existing Settings → Pages source set to main and / (root). You do not need a new repository or a new URL.
+6. Wait for deployment to finish in Actions. Then open your current website and refresh. Check every navigation link, the YouTube player, the commercial, the PDF, and the photography filters and enlarged views on a phone and computer.
 
-## Files
-- index.html — homepage, Work, About, Contact
-- chalk-commercial.html — video, contributions, reflection
-- styles.css — forest palette and responsive layout
-- assets/ — all photos, three real video frames, optimized video, favicon
-- .nojekyll — static hosting marker
+## Pages
+- index.html — compact introduction; IMAX is the largest, first featured project
+- videos.html — IMAX documentary and climbing chalk commercial
+- imax-documentary.html — documentary, contributions, process, credits, and reflection
+- chalk-commercial.html — original commercial with its existing project context
+- photography.html — 10 supplied photographs with category filters and enlarged viewing
+- live-a-little.html — screenplay PDF, download, and writing reflection
+- about.html — expanded introduction, hands-on teamwork, career direction, Japan plans, motivation, and personal photos
+- styles.css — original forest palette plus responsive styles for the new pages
+- assets/ — all images, original photograph exports, optimized commercial, screenplay PDF, and favicon
+- .nojekyll — static publishing marker
 
-## Updating
-The source is beginner-editable HTML and CSS. Portfolio copy is based on Aidan’s supplied wording, with grammar and spelling corrected at his request. Update copy directly in the relevant HTML file; homepage project context also appears on the project page. There are no fake projects, invented testimonials, or business claims.
+## Content
+The existing public repository was inspected before editing. Its source matched the saved starting version. The update retains the original design palette, headshot, contact details, branding, and commercial. New descriptions come from Aidan’s supplied project details with light grammar corrections. The IMAX credits distinguish contributions from Evan Meisberger, Daniel Yanac, and Jaden Alexander. The About page includes Aidan’s supplied background on teamwork, visualizing ideas, hands-on work, travel goals, and studying abroad in Japan, with light grammar corrections. No city/state or new biographical claims have been invented.
 
-The video is an optimized 720 × 1280 copy of the original 30-second upload. It has native controls and does not autoplay. If the commercial contains meaningful spoken content or meaningful sound cues, add an accurate WebVTT captions file using a <track kind="captions" src="assets/captions.vtt" srclang="en" label="English"> element inside <video>. A transcript or descriptive version can be added alongside the project notes.
+The photographs preserve the supplied framing and color grades. No additional color edits or cropping have been applied. The title-page preview is rendered directly from the supplied screenplay PDF. The documentary cover is the video’s actual YouTube thumbnail.
 
-## Checkpoint
-The homepage shows your name, professional headshot, career target, brand statement, three visible content areas, and a real work sample with context. Write your own 2–3 sentence completion plan, including when you will finish, in the Canvas comment box. It is intentionally absent from the public portfolio.
+## Accessibility and media
+Images have text alternatives; videos are click-to-play; gallery filters work as buttons and announce image counts. The enlargement uses a native dialog with keyboard focus and Escape support. Essential project context is written beside media. Visitors can watch the documentary directly on YouTube if embedding is unavailable. Add accurate closed captions on YouTube if the documentary does not already have them. For the local commercial, add an accurate WebVTT captions file if meaningful speech or sound cues need captions. No captions or transcript content has been invented.
 
-Business work and personal Instagram are intentionally omitted for now. Add more projects only when you have the actual media and your own role/context to include.
+## Validation
+Checked all local file references and page anchors, image metadata, page headings, gallery JavaScript syntax, and project ordering. A browser preview could not be launched in this environment, so final visual, mobile, PDF viewer, and embedded YouTube playback checks must be completed in your browser. This ZIP has not been deployed automatically; upload it to your existing repository to update the live site.
