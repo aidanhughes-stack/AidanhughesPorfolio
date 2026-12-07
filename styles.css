@@ -159,3 +159,66 @@ dialog>p { padding-top:12px; font-size:12px; }
  .supporting h2 { font-size:23px; }
  .feature-top>span { max-width:70px; text-align:right; }
 }
+
+/* Clear introduction and category gateway on the homepage. */
+.home-intro { margin:0 5%; padding:40px 0 32px; display:grid; grid-template-columns:minmax(0,1fr) 190px; gap:7%; align-items:center; }
+.home-intro h1 { margin:10px 0 18px; font-size:clamp(42px,5vw,68px); }
+.home-bio { max-width:790px; font-size:16px; line-height:1.65; }
+.home-brand { max-width:720px; font:normal 19px/1.5 Georgia,serif; color:var(--sage); margin-top:17px; }
+.about-link { display:inline-block; margin-top:18px; border-bottom:1px solid var(--line); font-size:13px; }
+.home-quick-contact { display:flex; flex-wrap:wrap; gap:24px; font-size:12px; margin-top:17px; }
+.home-headshot img { width:190px; height:240px; object-fit:cover; object-position:center 30%; }
+.home-choices { margin:0 5% 45px; }
+.home-choices .section-bar h2 { font-size:16px; }
+.home-route { display:flex; justify-content:space-between; gap:20px; align-items:center; border:1px solid var(--line); padding:21px 26px; }
+.home-route:hover { text-decoration:none; background:#ffffff0a; }
+.home-route h3 { font:normal 30px/1.2 Georgia,serif; margin:0; }
+.home-route p { font-size:12px; margin-top:8px; }
+.route-label { display:block; font-size:9px; font-weight:bold; letter-spacing:1.6px; margin-bottom:7px; }
+.route-arrow { font:normal 30px/1 Arial,sans-serif; }
+.home-route-primary { color:var(--ink); background:var(--cream); padding:24px 28px; }
+.home-route-primary:hover { background:#e6e8d7; }
+.home-route-primary h3 { font-size:42px; }
+.home-route-primary .route-arrow { font-size:44px; }
+.home-secondary-routes { display:grid; grid-template-columns:1fr 1fr; gap:16px; margin-top:16px; }
+.home-page .contact { border-top:1px solid var(--line); padding-top:35px; padding-bottom:45px; }
+.home-page .contact h2 { font-size:40px; margin:10px 0 15px; }
+.home-page .email { font-size:clamp(16px,2.1vw,27px); }
+@media(min-width:1600px) {
+ .home-intro,.home-choices { max-width:1440px; margin-left:auto; margin-right:auto; }
+}
+@media(max-width:760px) {
+ .home-intro { grid-template-columns:minmax(0,1fr) 110px; gap:22px; align-items:start; padding-top:30px; }
+ .home-headshot { grid-column:2; grid-row:1; padding-top:26px; }
+ .home-headshot img { width:110px; height:145px; }
+ .home-intro-copy { display:contents; }
+ .home-intro .eyebrow { grid-column:1/-1; }
+ .home-intro h1 { grid-column:1; grid-row:2; font-size:44px; margin:0; }
+ .home-headshot { grid-row:2; padding:0; }
+ .home-bio { grid-column:1/-1; font-size:15px; }
+ .home-brand { grid-column:1/-1; margin:0; font-size:18px; }
+ .about-link { grid-column:1/-1; width:fit-content; margin:0; }
+ .home-quick-contact { grid-column:1/-1; margin:0; }
+ .home-secondary-routes { grid-template-columns:1fr; gap:12px; margin-top:12px; }
+ .home-route,.home-route-primary { padding:20px; }
+ .home-route h3 { font-size:28px; }
+ .home-route-primary h3 { font-size:36px; }
+}
+
+/* Narrative film: widescreen playback and linked production evidence. */
+.narrative-player { background:#080c09; }
+.narrative-player video { max-width:none; width:100%; height:auto; aspect-ratio:16/9; }
+.mug-context { max-width:850px; margin-bottom:35px; }
+.mug-preproduction { margin-bottom:45px; }
+.planning-documents { display:grid; grid-template-columns:1fr 1fr; gap:32px; margin-top:12px; }
+.document-preview { display:flex; justify-content:center; align-items:center; height:300px; background:#e9e7de; }
+.document-preview img { width:100%; height:100%; object-fit:contain; }
+.planning-documents h3 { font-size:28px; margin-top:16px; }
+.planning-documents p { font-size:13px; margin:12px 0 18px; }
+.supporting-film { grid-template-columns:minmax(180px,35%) 1fr; }
+.supporting-film .support-image img { height:auto; aspect-ratio:16/9; object-fit:contain; }
+@media(max-width:760px) {
+ .planning-documents { grid-template-columns:1fr; }
+ .supporting-film { grid-template-columns:1fr; }
+ .supporting-film .support-image { max-width:500px; }
+}
