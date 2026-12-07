@@ -288,3 +288,20 @@ dialog>p { padding-top:12px; font-size:12px; }
  .writing-entry h2 { font-size:25px; }
  .writing-entry .button { white-space:normal; }
 }
+
+/* Larger homepage portrait without changing layout space. */
+.compact-home .home-headshot img {
+  transform:scale(1.25);
+  transform-origin:right center;
+  border-radius:12px;
+  -webkit-mask-image:linear-gradient(to right,transparent,#000 8%,#000 92%,transparent),linear-gradient(to bottom,transparent,#000 6%,#000 90%,transparent);
+  -webkit-mask-composite:source-in;
+  mask-image:linear-gradient(to right,transparent,#000 8%,#000 92%,transparent),linear-gradient(to bottom,transparent,#000 6%,#000 90%,transparent);
+  mask-composite:intersect;
+}
+@media(max-width:640px) {
+  .compact-home .home-headshot img {
+    transform:scale(1.15);
+    transform-origin:right top;
+  }
+}
